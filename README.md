@@ -1,20 +1,30 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+Network Simulator
+This tool allows users to build and test network topologies in a virtual environment. It provides a visual interface to drag and drop components and configure their connections.
 
-# Run and deploy your AI Studio app
+Features
+Interactive canvas for building network diagrams.
 
-This contains everything you need to run your app locally.
+Configurable network nodes and links.
 
-View your app in AI Studio: https://ai.studio/apps/320bea42-78b6-4fc4-af27-9e88fabd8942
+Real-time simulation of data flow.
 
-## Run Locally
+Support for standard networking protocols.
 
-**Prerequisites:**  Node.js
+Installation
+Clone the repository to your local machine.
 
+Run npm install to install the required dependencies.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Run npm run dev to start the development server.
+
+Open your browser to the local address provided in the terminal.
+
+Technologies Used
+Vite
+
+TypeScript
+
+CSS
+
+Usage
+Select components from the sidebar to add them to the workspace. Use the connection tool to link nodes. Open the settings panel for any node to adjust IP addresses or hardware specifications. Click the start button to begin the simulation.
